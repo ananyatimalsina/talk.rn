@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+	--text: #f2f2f2;
+	--background: #0d0d0d;
+	--primary: #232526;
+	--accent: #df9bf2;
+	--font-header: "Space Grotesk", system-ui, -apple-system, sans-serif;
+	--font-body: "Inter", system-ui, -apple-system, sans-serif;
+	
+	/* Reusable opacity values */
+	--opacity-10: 0.1;
+	--opacity-20: 0.2;
+	--opacity-30: 0.3;
+	--opacity-40: 0.4;
+	--opacity-50: 0.5;
+	--opacity-60: 0.6;
+	--opacity-70: 0.7;
+	
+	/* Common measurements */
+	--border-radius-sm: 20px;
+	--border-radius-md: 25px;
+	--border-radius-lg: 2rem;
+	--spacing-sm: 0.75rem;
+	--spacing-md: 1rem;
+	--spacing-lg: 1.5rem;
+	--spacing-xl: 2rem;
+	
+	/* Shadow variations */
+	--shadow-sm: 0 4px 6px -1px;
+	--shadow-md: 0 10px 25px;
+	--shadow-lg: 0 25px 50px -12px;
+	--shadow-xl: 0 25px 50px;
+}
+
+body {
+	font-family: var(--font-body);
+	font-weight: 400;
+	letter-spacing: -0.01em;
+}
